@@ -23,6 +23,8 @@ if hostname == "nixos-desktop" then
   require("config.hosts.work")
 elseif hostname == "laptop" then
   require("config.hosts.laptop")
+elseif hostname == "arch-home" then
+  require("config.hosts.home")
 else
   -- Fallback for unknown machines
   hl.monitor({
@@ -31,6 +33,15 @@ else
     position = "auto",
     scale = "auto",
   })
+  hl.config({
+  	input = {
+  		kb_layout = "de",
+  		follow_mouse = 2,
+  		float_switch_override_focus = 2,
+  	},
+  })
+
+
 end
 -- booleans
 ecosystem = {

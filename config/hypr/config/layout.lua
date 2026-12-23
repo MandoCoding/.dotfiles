@@ -16,7 +16,6 @@ hl.config({
 	},
 
 	dwindle = {
-    special_scale_factor = 0.8,
     preserve_split = true,
     }
 })
