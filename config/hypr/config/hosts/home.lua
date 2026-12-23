@@ -34,7 +34,7 @@ hl.monitor({
 hl.monitor({
     output = "HDMI-A-1",
     mode = "1920x1080@60",
-    position = "860x1440",
+    position = "340x1152",
     scale = 1.0,
     vrr = 2,
 })

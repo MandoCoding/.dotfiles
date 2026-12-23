@@ -67,10 +67,11 @@ keybind = shift+page_up=scroll_page_up
 ## Theming
 ## ===============================
 theme = /home/mando/.config/ghostty/themes/Adwaita-custom
-# theme = "/usr/share/ghostty/themes/Adwaita-custom"
 confirm-close-surface = false
 
 background-opacity = 0.66
+background-blur = true
+background-opacity-cells = true
 
 # Font (optional, safe default – remove if you already set one elsewhere)
 # font-family = monospace

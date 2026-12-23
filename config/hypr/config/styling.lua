@@ -62,6 +62,9 @@ hl.config({
 	}
 })
 
+--[[quick fixes]]
+
+
 --[[
 workspace = , gapsout:5, gapsin:3
 workspace = f[1], gapsout:5, gapsin:3
